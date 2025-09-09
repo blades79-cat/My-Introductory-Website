@@ -1,0 +1,214 @@
+Blah blah blah excuses Rose<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charles Blades — Personal Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #7ec6f7;
+      --secondary: #d0e6fa;
+      --accent: #b9e3f9;
+      --white: #fff;
+      --text: #2b3a67;
+      --navbg: #eaf6fb;
+    }
+    body {
+      margin: 0;
+      background: var(--secondary);
+      font-family: 'Nunito', Arial, sans-serif;
+      color: var(--text);
+    }
+    header {
+      background: var(--navbg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.2em 2em;
+      border-bottom: 2px solid var(--primary);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      font-family: 'Montserrat', cursive;
+      font-size: 1.7em;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 1px;
+    }
+    .logo img {
+      height: 40px;
+      margin-right: 13px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--primary);
+    }
+    nav a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+      margin: 0 0.9em;
+      padding: 7px 15px;
+      border-radius: 22px;
+      transition: background 0.2s;
+      font-size: 1.1em;
+    }
+    nav a:hover {
+      background: var(--primary);
+      color: var(--white);
+    }
+    main {
+      max-width: 820px;
+      margin: 2.5em auto;
+      background: var(--white);
+      border-radius: 25px;
+      box-shadow: 0 8px 32px 0 rgba(126,198,247,0.15);
+      padding: 2.3em;
+    }
+    section {
+      margin-bottom: 2.7em;
+    }
+    h1, h2, h3 {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--primary);
+      margin-top: 0;
+    }
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 0.2em;
+    }
+    .cute-img {
+      width: 100px;
+      border-radius: 25px;
+      border: 3px solid var(--primary);
+      background: var(--accent);
+      display: block;
+      margin: 0 auto 1em auto;
+      box-shadow: 0 2px 8px 0 rgba(126,198,247,0.12);
+    }
+    .skills-list, .media-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2em;
+      list-style: none;
+      padding: 0;
+    }
+    .skill, .media {
+      background: var(--accent);
+      border-radius: 18px;
+      padding: 1em 1.3em;
+      box-shadow: 0 2px 8px 0 rgba(126,198,247,0.10);
+      min-width: 160px;
+      flex: 1 1 40%;
+      display: flex;
+      align-items: center;
+      font-size: 1.1em;
+      font-weight: 600;
+    }
+    .skill img, .media img {
+      width: 34px;
+      margin-right: 13px;
+      border-radius: 12px;
+      background: var(--white);
+      border: 1.5px solid var(--primary);
+    }
+    .projects-list {
+      list-style: none;
+      padding: 0;
+      margin: 1em 0 0 0;
+    }
+    .projects-list li {
+      margin-bottom: 1em;
+      border-left: 4px solid var(--primary);
+      background: var(--accent);
+      padding: 0.8em 1.2em;
+      border-radius: 12px;
+      box-shadow: 0 1px 5px 0 rgba(126,198,247,0.08);
+      font-size: 1.08em;
+    }
+    .projects-list a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .projects-list a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+    /* Responsive */
+    @media (max-width: 700px) {
+      main { padding: 1em; }
+      .skills-list, .media-list { flex-direction: column; gap: .7em;}
+      nav a { margin: 0 0.4em; font-size: .99em;}
+      .logo { font-size: 1.1em;}
+      header { padding: 0.7em 1em;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://img.icons8.com/color/96/cute-planet.png" alt="Cute Earth" />
+      Charles Blades
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#motive">Motive & Message</a>
+      <a href="#skills">Skills</a>
+      <a href="#media">Favorite Media</a>
+      <a href="#projects">Projects</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=facearea&w=256&q=80" alt="Charles's Avatar" class="cute-img">
+      <h1>Hi, I'm Charles Blades! <span aria-label="Sparkles" title="Sparkles">✨</span></h1>
+      <p>
+        Welcome to my personal website! I'm passionate about environmental sustainability, coding, and the pursuit of knowledge. Here, you'll find my latest projects, thoughts, and interests—a growing reference point for my journey as a lifelong learner and creator.
+      </p>
+    </section>
+    <section id="motive">
+      <h2>🌱 Motive & Message</h2>
+      <p>
+        My goal is to continually learn, grow, and share knowledge—both to better myself and to make a positive impact on the world. This website is my digital garden: a place to collect projects, reflect on my progress, and inspire others to join me in understanding our planet, technology, and ourselves. I believe curiosity, creativity, and compassion can help us build a better, more sustainable future for everyone.
+      </p>
+    </section>
+    <section id="skills">
+      <h2>🛠️ Skills I Bring</h2>
+      <ul class="skills-list">
+        <li class="skill"><img src="https://img.icons8.com/color/48/earth-planet.png" alt="Earth Icon"> Environmental Sustainability</li>
+        <li class="skill"><img src="https://img.icons8.com/color/48/clouds.png" alt="Climate Icon"> Climate Change Awareness</li>
+        <li class="skill"><img src="https://img.icons8.com/color/48/laptop-coding.png" alt="Coding Icon"> Coding & Web Development</li>
+        <li class="skill"><img src="https://img.icons8.com/color/48/brain.png" alt="Learning Icon"> Commitment to Learning & Growth</li>
+        <li class="skill"><img src="https://img.icons8.com/color/48/like--v2.png" alt="Improvement Icon"> Always Striving to Improve</li>
+      </ul>
+    </section>
+    <section id="media">
+      <h2>🎀 Favorite Media</h2>
+      <ul class="media-list">
+        <li class="media"><img src="https://img.icons8.com/color/48/magical.png" alt="Magical Icon">Anime: Madoka Magica</li>
+        <li class="media"><img src="https://img.icons8.com/color/48/teen-titans-go.png" alt="Teen Titans Icon">Show: Teen Titans</li>
+        <li class="media"><img src="https://img.icons8.com/color/48/joystick.png" alt="Games Icon">Game: Mortal Kombat</li>
+        <li class="media"><img src="https://img.icons8.com/color/48/iron-man.png" alt="Marvel Icon">Game: Marvel Rivals</li>
+      </ul>
+    </section>
+    <section id="projects">
+      <h2>📚 My Projects</h2>
+      <p>Check out my projects and follow my progress on GitHub:</p>
+      <ul class="projects-list">
+        <li>
+          <a href="https://github.com/blades79-cat/WD-LL4-Student-Starter" target="_blank">WD-LL4-Student-Starter</a>: My starter template for learning web development.
+        </li>
+        <li>
+          <a href="https://github.com/blades79-cat/01-prj-personal-site" target="_blank">01-prj-personal-site</a>: This very website! See the source code and updates here.
+        </li>
+        <!-- Add more projects as you build them! -->
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
